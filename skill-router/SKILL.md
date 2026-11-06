@@ -183,6 +183,16 @@ ROOT: D:\AI-Skills
 
 > ⚠️ Pentest: konfirmasi scope+otorisasi dulu (`authorized-scope-checker`). Audit defensif: aman dipakai kapan saja di kode sendiri. Reverse engineering: hanya software yang user miliki/berhak analisis (audit, research, CTF, interop).
 
+### Email (`<ROOT>\email\`)
+
+| Kalau task-nya... | Pakai skill |
+|---|---|
+| Fitur email di app (reset password, nota, notifikasi, welcome) — PHP/Laravel/CI3/Node | `email-dev` |
+| Email masuk spam / setup SPF, DKIM, DMARC / pilih provider | `email-dev` |
+| Postmark: kirim (single/batch/template), inbound parse, webhook, best practice | `postmark-send-email`, `postmark-inbound`, `postmark-webhooks`, `postmark-templates`, `postmark-email-best-practices` |
+| Template HTML email kompleks (table layout, MJML) | `email-dev` + `languages/dotnet/mjml-email-templates` |
+| Copy/tone email natural anti-template | `writing/writing-for-humans` + `writing/anti-slop` |
+
 ### Images & Asset Maker (`<ROOT>\images\`)
 
 | Kalau task-nya... | Pakai skill |

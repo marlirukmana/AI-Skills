@@ -1,6 +1,6 @@
 # Koleksi AI Skills — Web Developer + Trading + Security + Bahasa (Full-Stack Library)
 
-Kumpulan **345 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
+Kumpulan **351 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
 
 ## Cara Pakai
 
@@ -244,6 +244,17 @@ Tambahan pentest & audit (56 skill total di `security/`):
 | `docker-expert`, `docker-compose` | Docker & compose patterns |
 | `devops-engineer`, `kubernetes-specialist`, `terraform-engineer`, `sre-engineer`, `monitoring-expert` | DevOps, K8s, IaC, SRE, observability |
 
+### `email/` — Email Development (6 skill)
+
+| Skill | Fungsi | Sumber |
+|---|---|---|
+| `email-dev` | Provider-agnostic: pilih provider (SES/Postmark/Mailgun/Resend/SMTP), SPF+DKIM+DMARC, deliverability, queue+retry, template rules, Mailpit testing, bounce handling, keamanan — custom untuk stack PHP/Laravel/CI3/Node | custom |
+| `postmark-send-email` | Kirim via Postmark: single, batch (500), template, bulk, attachment, message stream | ActiveCampaign resmi (MIT) |
+| `postmark-templates` | Template server-side Postmark | resmi |
+| `postmark-webhooks` | Webhook delivery/bounce/open tracking | resmi |
+| `postmark-inbound` | Parse inbound email | resmi |
+| `postmark-email-best-practices` | Deliverability & praktik Postmark | resmi |
+
 ### `databases/` (3) · `ai-ml/` (6)
 
 - `databases/`: `sql-pro`, `postgres-pro`, `database-optimizer`
@@ -327,6 +338,7 @@ Skill *proses* yang menaikkan kualitas output coding (dipakai **bersama** skill 
 - [Aaronontheweb/dotnet-skills](https://github.com/Aaronontheweb/dotnet-skills) — 30+ skill .NET + agents
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) — 65 skill lintas bahasa/framework/devops (11,5k★)
 - [obra/superpowers](https://github.com/obra/superpowers) — metodologi kerja agent: brainstorming, TDD, debugging, review, subagent (313k★, MIT)
+- [ActiveCampaign/postmark-skills](https://github.com/ActiveCampaign/postmark-skills) — skill email resmi Postmark (MIT) · [defuj/opencode-agent-kit](https://github.com/defuj/opencode-agent-kit) — ci3-rest-api & koleksi 200+ skill
 - [badseal/ssh-skill](https://github.com/badseal/ssh-skill) · [aiyanjiu-git/claude-deploy-skill](https://github.com/aiyanjiu-git/claude-deploy-skill) · [inja-online/ftp-deployer](https://github.com/inja-online/ftp-deployer)
 - [UncertaintyDeterminesYou4ndMe/powershell-windows-cli-agent-skill](https://github.com/UncertaintyDeterminesYou4ndMe/powershell-windows-cli-agent-skill) · [Misaka-Mikoto-Tech/agent-skills](https://github.com/Misaka-Mikoto-Tech/agent-skills)
 - [MohamedAbdallah-14/prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) · [shaharsha/claude-skills](https://github.com/shaharsha/claude-skills) · [lxfater/nano-image-generator-skill](https://github.com/lxfater/nano-image-generator-skill) · [sateezg/codex-bridge](https://github.com/sateezg/codex-bridge) · [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)
