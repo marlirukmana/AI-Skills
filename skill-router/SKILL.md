@@ -189,6 +189,7 @@ ROOT: D:\AI-Skills
 | Kalau task-nya... | Pakai skill |
 |---|---|
 | **Dokumen software lengkap**: SRS, PRD, SDD/DESIGN_DOC, OpenAPI, user manual, runbook — dari template (greenfield) atau reverse-engineer dari kode | `sdlc/documentation-specialist` (77 file: template + panduan per tipe dok) |
+| **User guide / manual app**, how-to, getting started, KB article | `sdlc/documentation-specialist` (baca `references/workflows/user-docs-workflow.md` + template `user-manual.md`; output Word → `documents/docx`) |
 | Flowchart, sequence, class, **ER diagram**, state, C4, architecture — Mermaid dari teks/kode | `sdlc/design-doc-mermaid` atau `sdlc/mermaid-diagrams` |
 | Diagram `.drawio` (edit XML, PNG, layout) | `sdlc/draw-io` |
 | Arsitektur C4 (context→container→component) | `sdlc/c4-architecture` |
