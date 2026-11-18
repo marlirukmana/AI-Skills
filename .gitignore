@@ -16,3 +16,7 @@ desktop.ini
 # Temp
 *.tmp
 *.log
+
+# diblokir Windows security tooling (nama/konten UAC bypass) — skip permanen
+security/offensive/privesc-windows/references/uac-bypass.md
+security/offensive/privesc-windows/scripts/uac_bypass.ps1

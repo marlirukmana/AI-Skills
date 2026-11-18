@@ -1,0 +1,282 @@
+﻿{
+    "version":  1,
+    "note":  "Sumber upstream per kategori skill. check-updates.ps1 membandingkan baselineSha dengan HEAD terbaru. Jalankan \u0027.\\check-updates.ps1 -Baseline\u0027 setelah refresh skill untuk menyimpan snapshot baru.",
+    "sources":  [
+                    {
+                        "repo":  "laravel/agent-skills",
+                        "local":  "laravel/",
+                        "baselineSha":  "aae1ccf99",
+                        "baselineDate":  "2026-11-14T00:18:40Z"
+                    },
+                    {
+                        "repo":  "anthropics/skills",
+                        "local":  "documents/, ui-ux/",
+                        "baselineSha":  "e4bb5d960",
+                        "baselineDate":  "2026-11-16T14:22:47Z"
+                    },
+                    {
+                        "repo":  "ceilidhboy/skills",
+                        "local":  "laravel/ (konvensi)",
+                        "baselineSha":  "7978f9af4",
+                        "baselineDate":  "2026-11-16T17:13:02Z"
+                    },
+                    {
+                        "repo":  "peterfox/agent-skills",
+                        "local":  "php/, workflow/",
+                        "baselineSha":  "e21f48024",
+                        "baselineDate":  "2026-04-15T08:22:49Z"
+                    },
+                    {
+                        "repo":  "enlivenapp/Codeigniter4-App-and-API-Skills-for-Claude-Code",
+                        "local":  "codeigniter/ (ci4, shield)",
+                        "baselineSha":  "b69a50e04",
+                        "baselineDate":  "2026-04-11T14:38:38Z"
+                    },
+                    {
+                        "repo":  "yasserstudio/codeigniter-skills",
+                        "local":  "codeigniter/ (ci3+ci4)",
+                        "baselineSha":  "19acc9fff",
+                        "baselineDate":  "2026-04-26T17:32:54Z"
+                    },
+                    {
+                        "repo":  "planetscale/database-skills",
+                        "local":  "mysql/, databases/",
+                        "baselineSha":  "f6ed002d0",
+                        "baselineDate":  "2026-10-07T18:09:14Z"
+                    },
+                    {
+                        "repo":  "mintuz/skills",
+                        "local":  "workflow/, writing/",
+                        "baselineSha":  "8cc95d914",
+                        "baselineDate":  "2026-11-13T11:21:10Z"
+                    },
+                    {
+                        "repo":  "vurakit/agentup",
+                        "local":  "php/php-pro-max",
+                        "baselineSha":  "b072685fa",
+                        "baselineDate":  "2026-03-12T09:46:40Z"
+                    },
+                    {
+                        "repo":  "agiprolabs/claude-trading-skills",
+                        "local":  "trading/",
+                        "baselineSha":  "981e1d736",
+                        "baselineDate":  "2026-09-03T02:19:34Z"
+                    },
+                    {
+                        "repo":  "marketcalls/vectorbt-backtesting-skills",
+                        "local":  "trading/ (vectorbt)",
+                        "baselineSha":  "05d9e8b12",
+                        "baselineDate":  "2026-07-12T14:44:37Z"
+                    },
+                    {
+                        "repo":  "rgg81/crypto-trade-claude-code",
+                        "local":  "trading/ (tempest)",
+                        "baselineSha":  "8359b85a0",
+                        "baselineDate":  "2026-08-06T09:13:27Z"
+                    },
+                    {
+                        "repo":  "pedrobraiti/vizier-trading-skill",
+                        "local":  "trading/vizier",
+                        "baselineSha":  "d5cad4759",
+                        "baselineDate":  "2026-07-13T16:43:18Z"
+                    },
+                    {
+                        "repo":  "0xrikt/crypto-skills",
+                        "local":  "trading-bots/",
+                        "baselineSha":  "360c5e24d",
+                        "baselineDate":  "2026-01-25T09:43:23Z"
+                    },
+                    {
+                        "repo":  "WilliamYi951208/trading-assistant",
+                        "local":  "trading-bots/gold-futures-assistant",
+                        "baselineSha":  "9324c084d",
+                        "baselineDate":  "2026-06-15T05:49:43Z"
+                    },
+                    {
+                        "repo":  "binance/binance-skills-hub",
+                        "local":  "trading/binance/",
+                        "baselineSha":  "7d1b1f78d",
+                        "baselineDate":  "2026-11-12T14:05:39Z"
+                    },
+                    {
+                        "repo":  "kjmagnan1s/anti-slop",
+                        "local":  "anti-slop/",
+                        "baselineSha":  "4a3ec6da8",
+                        "baselineDate":  "2026-10-22T03:29:57Z"
+                    },
+                    {
+                        "repo":  "hannsxpeter/humanizer",
+                        "local":  "writing/",
+                        "baselineSha":  "e8f1248a7",
+                        "baselineDate":  "2026-10-08T02:53:44Z"
+                    },
+                    {
+                        "repo":  "miqdadbadjuber/anti-slop",
+                        "local":  "anti-slop/",
+                        "baselineSha":  "57b92d497",
+                        "baselineDate":  "2026-11-17T11:36:41Z"
+                    },
+                    {
+                        "repo":  "morluto/rea",
+                        "local":  "security/reverse-engineer-anything",
+                        "baselineSha":  "e2e3881c0",
+                        "baselineDate":  "2026-11-18T02:00:19Z"
+                    },
+                    {
+                        "repo":  "hassan-algo/open-sesame",
+                        "local":  "security/ (pentest)",
+                        "baselineSha":  "5a5600568",
+                        "baselineDate":  "2026-10-22T18:23:37Z"
+                    },
+                    {
+                        "repo":  "quang-ute/kali-pentest",
+                        "local":  "security/ (kali)",
+                        "baselineSha":  "e9e65e915",
+                        "baselineDate":  "2026-05-08T14:05:05Z"
+                    },
+                    {
+                        "repo":  "hypnguyen1209/offensive-claude",
+                        "local":  "security/offensive/",
+                        "baselineSha":  "7baa2fdea",
+                        "baselineDate":  "2026-10-22T07:04:12Z"
+                    },
+                    {
+                        "repo":  "45ck/pentest-security-testing-skills",
+                        "local":  "security/pt-methodology/",
+                        "baselineSha":  "59951656d",
+                        "baselineDate":  "2026-04-11T01:47:08Z"
+                    },
+                    {
+                        "repo":  "trailofbits/skills",
+                        "local":  "security/ (audit)",
+                        "baselineSha":  "149d7b21f",
+                        "baselineDate":  "2026-11-12T17:48:47Z"
+                    },
+                    {
+                        "repo":  "Aaronontheweb/dotnet-skills",
+                        "local":  "languages/ (.NET)",
+                        "baselineSha":  "5ca5db8cf",
+                        "baselineDate":  "2026-10-28T18:27:36Z"
+                    },
+                    {
+                        "repo":  "Jeffallan/claude-skills",
+                        "local":  "languages/, devops/",
+                        "baselineSha":  "67c1961b1",
+                        "baselineDate":  "2026-11-16T17:30:26Z"
+                    },
+                    {
+                        "repo":  "obra/superpowers",
+                        "local":  "superpowers/",
+                        "baselineSha":  "22f0b463e",
+                        "baselineDate":  "2026-11-03T22:17:07Z"
+                    },
+                    {
+                        "repo":  "ActiveCampaign/postmark-skills",
+                        "local":  "email/postmark-*",
+                        "baselineSha":  "b8e0c5051",
+                        "baselineDate":  "2026-11-10T18:39:11Z"
+                    },
+                    {
+                        "repo":  "defuj/opencode-agent-kit",
+                        "local":  "codeigniter/ci3-rest-api, data/dashboard-builder, data/data-scraper-agent",
+                        "baselineSha":  "79ff74afb",
+                        "baselineDate":  "2026-07-06T03:27:14Z"
+                    },
+                    {
+                        "repo":  "SpillwaveSolutions/document-specialist-skill",
+                        "local":  "sdlc/documentation-specialist",
+                        "baselineSha":  "29e75b839",
+                        "baselineDate":  "2026-11-05T16:27:58Z"
+                    },
+                    {
+                        "repo":  "SpillwaveSolutions/design-doc-mermaid",
+                        "local":  "sdlc/design-doc-mermaid",
+                        "baselineSha":  "c36d83503",
+                        "baselineDate":  "2026-08-24T21:03:44Z"
+                    },
+                    {
+                        "repo":  "rafaelgorski/problem-based-srs",
+                        "local":  "sdlc/problem-based-srs",
+                        "baselineSha":  "d7472af70",
+                        "baselineDate":  "2026-10-22T22:05:25Z"
+                    },
+                    {
+                        "repo":  "softaworks/agent-toolkit",
+                        "local":  "sdlc/ (mermaid, c4, schema, requirements, qa, drawio, handoff)",
+                        "baselineSha":  "3027f20f3",
+                        "baselineDate":  "2026-03-05T16:46:24Z"
+                    },
+                    {
+                        "repo":  "Mindrally/skills",
+                        "local":  "data/",
+                        "baselineSha":  "7682ca777",
+                        "baselineDate":  "2026-10-08T23:37:42Z"
+                    },
+                    {
+                        "repo":  "itallstartedwithaidea/agent-skills",
+                        "local":  "data/scientific-data-analysis",
+                        "baselineSha":  "7a04ccbde",
+                        "baselineDate":  "2026-04-12T20:20:56Z"
+                    },
+                    {
+                        "repo":  "badseal/ssh-skill",
+                        "local":  "server/ (ssh)",
+                        "baselineSha":  "c6c8a184a",
+                        "baselineDate":  "2026-08-24T09:57:22Z"
+                    },
+                    {
+                        "repo":  "aiyanjiu-git/claude-deploy-skill",
+                        "local":  "server/ (deploy)",
+                        "baselineSha":  "3d587f9b5",
+                        "baselineDate":  "2026-03-21T13:43:21Z"
+                    },
+                    {
+                        "repo":  "inja-online/ftp-deployer",
+                        "local":  "server/ (ftp)",
+                        "baselineSha":  "471f8e4d0",
+                        "baselineDate":  "2026-07-03T16:37:41Z"
+                    },
+                    {
+                        "repo":  "UncertaintyDeterminesYou4ndMe/powershell-windows-cli-agent-skill",
+                        "local":  "powershell/",
+                        "baselineSha":  "90a59539d",
+                        "baselineDate":  "2026-06-12T10:35:46Z"
+                    },
+                    {
+                        "repo":  "Misaka-Mikoto-Tech/agent-skills",
+                        "local":  "powershell/, misc",
+                        "baselineSha":  "711abaf61",
+                        "baselineDate":  "2026-09-21T13:28:25Z"
+                    },
+                    {
+                        "repo":  "MohamedAbdallah-14/prompt-to-asset",
+                        "local":  "images/",
+                        "baselineSha":  "1e66880c2",
+                        "baselineDate":  "2026-07-21T08:07:25Z"
+                    },
+                    {
+                        "repo":  "shaharsha/claude-skills",
+                        "local":  "images/, misc",
+                        "baselineSha":  "44e1ef1d4",
+                        "baselineDate":  "2026-11-17T18:12:53Z"
+                    },
+                    {
+                        "repo":  "lxfater/nano-image-generator-skill",
+                        "local":  "images/ (nano)",
+                        "baselineSha":  "017d4c02b",
+                        "baselineDate":  "2026-01-04T06:18:14Z"
+                    },
+                    {
+                        "repo":  "sateezg/codex-bridge",
+                        "local":  "workflow/ (bridge)",
+                        "baselineSha":  "ce89dd495",
+                        "baselineDate":  "2026-08-10T07:56:11Z"
+                    },
+                    {
+                        "repo":  "alirezarezvani/claude-skills",
+                        "local":  "devops/ (docker)",
+                        "baselineSha":  "f8593c494",
+                        "baselineDate":  "2026-11-17T08:35:08Z"
+                    }
+                ]
+}

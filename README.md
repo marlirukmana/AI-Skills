@@ -338,6 +338,7 @@ Skill *proses* yang menaikkan kualitas output coding (dipakai **bersama** skill 
 - **`agents/laravel-simplifier.md`** bukan skill, melainkan definisi agent dari repo resmi Laravel. Tempelkan isinya sebagai instruksi, atau daftarkan sebagai custom subagent profile.
 - **Konflik nama**: saat meng-copy banyak skill ke satu folder `skills/`, pastikan nama folder unik (nama folder = ID skill).
 - **Update**: skill diambil dari repo sumber per November 2026; cek repo aslinya untuk versi terbaru.
+- **Cek update upstream**: jalankan `.\check-updates.ps1` (butuh `gh auth login`) — membandingkan baseline di `skill-sources.json` dengan HEAD terbaru 46 repo sumber. Setelah refresh skill, jalankan `.\check-updates.ps1 -Baseline` untuk menyimpan snapshot baru.
 
 ## Sumber & Kredit
 
