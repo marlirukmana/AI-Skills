@@ -1,16 +1,17 @@
 ---
 name: skill-router
 description: >-
-  Router ke perpustakaan 343 skill (Laravel, CodeIgniter, PHP, MySQL, UI/UX, testing,
+  Router ke perpustakaan 362 skill (Laravel, CodeIgniter, PHP, MySQL, UI/UX, testing,
   workflow, trading, Binance, dokumen Office, anti-slop, pentest/security-audit,
   reverse engineering, image/icon maker, SSH/FTP/PowerShell, Docker/DevOps, semua
   bahasa: Python/JS/TS/Go/Rust/Java/C#/C++/.NET, framework: React/Vue/Angular/Next/
-  Django/FastAPI, AI/ML, metodologi superpowers: brainstorming/planning/TDD/debugging/
-  code-review/subagent). WAJIB dipakai di awal setiap task untuk memilih skill yang
-  paling cocok sebelum mulai coding/analisis/menulis. Triggers: any task — web dev,
-  MySQL, UI, testing, refactor, crypto/Binance/bot, Office docs, slop, pentest,
-  audit, SSH/FTP deploy, PowerShell, Dockerfile, K8s, bahasa apapun, icon/logo,
-  fitur besar, debug, plan.
+  Django/FastAPI, AI/ML, email, dokumentasi software SDLC: SRS/PRD/diagram Mermaid/
+  ERD/flowchart/database-design, metodologi superpowers: brainstorming/planning/TDD/
+  debugging/code-review/subagent). WAJIB dipakai di awal setiap task untuk memilih
+  skill yang paling cocok sebelum mulai coding/analisis/menulis. Triggers: any task —
+  web dev, MySQL, UI, testing, refactor, crypto/Binance/bot, Office docs, slop,
+  pentest, audit, SSH/FTP deploy, PowerShell, Dockerfile, K8s, bahasa apapun,
+  icon/logo, fitur besar, debug, plan, email, dokumentasi SRS/ERD/diagram.
 ---
 
 # Skill Router
@@ -182,6 +183,22 @@ ROOT: D:\AI-Skills
 | Security review cepat / secure coding guardian | `security/audit/security-reviewer`, `secure-code-guardian` |
 
 > ⚠️ Pentest: konfirmasi scope+otorisasi dulu (`authorized-scope-checker`). Audit defensif: aman dipakai kapan saja di kode sendiri. Reverse engineering: hanya software yang user miliki/berhak analisis (audit, research, CTF, interop).
+
+### Dokumentasi Software & Diagram SDLC (`<ROOT>\sdlc\`)
+
+| Kalau task-nya... | Pakai skill |
+|---|---|
+| **Dokumen software lengkap**: SRS, PRD, SDD/DESIGN_DOC, OpenAPI, user manual, runbook — dari template (greenfield) atau reverse-engineer dari kode | `sdlc/documentation-specialist` (77 file: template + panduan per tipe dok) |
+| Flowchart, sequence, class, **ER diagram**, state, C4, architecture — Mermaid dari teks/kode | `sdlc/design-doc-mermaid` atau `sdlc/mermaid-diagrams` |
+| Diagram `.drawio` (edit XML, PNG, layout) | `sdlc/draw-io` |
+| Arsitektur C4 (context→container→component) | `sdlc/c4-architecture` |
+| **Desain database**: schema SQL/NoSQL, normalisasi, indexing | `sdlc/database-schema-designer` |
+| Requirements masih ambigu — klarifikasi sebelum desain | `sdlc/requirements-clarity` |
+| SRS metodologi problem-based (traceability problem→requirement) | `sdlc/problem-based-srs` |
+| Handoff doc frontend↔backend (API contract, data needs) | `sdlc/frontend-to-backend-requirements`, `backend-to-frontend-handoff-docs` |
+| Test plan, test case, regression suite, bug report QA | `sdlc/qa-test-planner` |
+
+> Output diagram default **Mermaid** (render di GitHub/IDE). Untuk Confluence/Word → render PNG/SVG dulu (lihat panduan di `design-doc-mermaid`).
 
 ### Email (`<ROOT>\email\`)
 

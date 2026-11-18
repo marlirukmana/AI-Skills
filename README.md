@@ -1,6 +1,6 @@
 # Koleksi AI Skills — Web Developer + Trading + Security + Bahasa (Full-Stack Library)
 
-Kumpulan **351 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
+Kumpulan **362 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
 
 ## Cara Pakai
 
@@ -244,6 +244,22 @@ Tambahan pentest & audit (56 skill total di `security/`):
 | `docker-expert`, `docker-compose` | Docker & compose patterns |
 | `devops-engineer`, `kubernetes-specialist`, `terraform-engineer`, `sre-engineer`, `monitoring-expert` | DevOps, K8s, IaC, SRE, observability |
 
+### `sdlc/` — Dokumentasi Software & Diagram (11 skill)
+
+| Skill | Fungsi | Sumber |
+|---|---|---|
+| `documentation-specialist` ⭐ | Suite dokumentasi software lengkap (77 file): **SRS, PRD, SDD/DESIGN_DOC.md, OpenAPI, user manual, tutorial, runbook** — greenfield dari template atau reverse-engineer dari kode; diagram Mermaid; audit doc; konversi MD→DOCX→PDF | SpillwaveSolutions |
+| `design-doc-mermaid` | Diagram Mermaid dari teks/kode: **flowchart, sequence, class, ER, state, C4, architecture** + script render PNG/SVG untuk Confluence/Word | SpillwaveSolutions |
+| `mermaid-diagrams` | Referensi sintaks Mermaid komprehensif (semua tipe diagram) | softaworks/agent-toolkit |
+| `c4-architecture` | Dokumentasi arsitektur model C4 (context→container→component→code) | agent-toolkit |
+| `database-schema-designer` | **Desain schema database**: SQL & NoSQL, normalisasi, indexing, relasi | agent-toolkit |
+| `problem-based-srs` | Metodologi SRS berbasis masalah (traceability problem→requirement, Gorski & Stadzisz) | rafaelgorski |
+| `requirements-clarity` | Klarifikasi requirement ambigu sebelum desain | agent-toolkit |
+| `frontend-to-backend-requirements` | Dokumentasi kebutuhan data frontend → backend | agent-toolkit |
+| `backend-to-frontend-handoff-docs` | Handoff doc API backend → frontend | agent-toolkit |
+| `draw-io` | Diagram `.drawio`: edit XML, konversi PNG, layout | agent-toolkit |
+| `qa-test-planner` | Test plan, test case, regression suite, bug report | agent-toolkit |
+
 ### `email/` — Email Development (6 skill)
 
 | Skill | Fungsi | Sumber |
@@ -339,6 +355,8 @@ Skill *proses* yang menaikkan kualitas output coding (dipakai **bersama** skill 
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) — 65 skill lintas bahasa/framework/devops (11,5k★)
 - [obra/superpowers](https://github.com/obra/superpowers) — metodologi kerja agent: brainstorming, TDD, debugging, review, subagent (313k★, MIT)
 - [ActiveCampaign/postmark-skills](https://github.com/ActiveCampaign/postmark-skills) — skill email resmi Postmark (MIT) · [defuj/opencode-agent-kit](https://github.com/defuj/opencode-agent-kit) — ci3-rest-api & koleksi 200+ skill
+- [SpillwaveSolutions/document-specialist-skill](https://github.com/SpillwaveSolutions/document-specialist-skill) + [design-doc-mermaid](https://github.com/SpillwaveSolutions/design-doc-mermaid) — dokumentasi software SRS/SDD/OpenAPI + diagram Mermaid
+- [rafaelgorski/problem-based-srs](https://github.com/rafaelgorski/problem-based-srs) — SRS problem-based (MIT) · [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) — mermaid, C4, schema DB, requirements, QA plan, draw.io
 - [badseal/ssh-skill](https://github.com/badseal/ssh-skill) · [aiyanjiu-git/claude-deploy-skill](https://github.com/aiyanjiu-git/claude-deploy-skill) · [inja-online/ftp-deployer](https://github.com/inja-online/ftp-deployer)
 - [UncertaintyDeterminesYou4ndMe/powershell-windows-cli-agent-skill](https://github.com/UncertaintyDeterminesYou4ndMe/powershell-windows-cli-agent-skill) · [Misaka-Mikoto-Tech/agent-skills](https://github.com/Misaka-Mikoto-Tech/agent-skills)
 - [MohamedAbdallah-14/prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) · [shaharsha/claude-skills](https://github.com/shaharsha/claude-skills) · [lxfater/nano-image-generator-skill](https://github.com/lxfater/nano-image-generator-skill) · [sateezg/codex-bridge](https://github.com/sateezg/codex-bridge) · [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)
