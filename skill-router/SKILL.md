@@ -1,17 +1,19 @@
 ---
 name: skill-router
 description: >-
-  Router ke perpustakaan 362 skill (Laravel, CodeIgniter, PHP, MySQL, UI/UX, testing,
+  Router ke perpustakaan 377 skill (Laravel, CodeIgniter, PHP, MySQL, UI/UX, testing,
   workflow, trading, Binance, dokumen Office, anti-slop, pentest/security-audit,
   reverse engineering, image/icon maker, SSH/FTP/PowerShell, Docker/DevOps, semua
   bahasa: Python/JS/TS/Go/Rust/Java/C#/C++/.NET, framework: React/Vue/Angular/Next/
   Django/FastAPI, AI/ML, email, dokumentasi software SDLC: SRS/PRD/diagram Mermaid/
-  ERD/flowchart/database-design, metodologi superpowers: brainstorming/planning/TDD/
+  ERD/flowchart/database-design, data analyst: EDA/pandas/viz/jupyter/SQL/dashboard,
+  metodologi superpowers: brainstorming/planning/TDD/
   debugging/code-review/subagent). WAJIB dipakai di awal setiap task untuk memilih
   skill yang paling cocok sebelum mulai coding/analisis/menulis. Triggers: any task —
   web dev, MySQL, UI, testing, refactor, crypto/Binance/bot, Office docs, slop,
   pentest, audit, SSH/FTP deploy, PowerShell, Dockerfile, K8s, bahasa apapun,
-  icon/logo, fitur besar, debug, plan, email, dokumentasi SRS/ERD/diagram.
+  icon/logo, fitur besar, debug, plan, email, dokumentasi SRS/ERD/diagram,
+  analisis data, EDA, visualisasi, dashboard, laporan data.
 ---
 
 # Skill Router
@@ -240,6 +242,23 @@ Skill *proses* (cara agent bekerja), bukan domain. Load **bersama skill domain**
 | Meta: cara pakai framework superpowers / cek skill gagal jalan | `using-superpowers`, `diagnosing-superpowers` |
 
 > `executing-plans` & `subagent-driven-development` saling memanggil via path relatif — keduanya sudah terinstall bersama.
+
+### Data Analyst & Data Science (`<ROOT>\data\`, `<ROOT>\ai-ml\`)
+
+| Kalau task-nya... | Pakai skill |
+|---|---|
+| **EDA / analisis dataset** (inspect, clean, explore, insight) | `data/data-analyst`, `data/analytics-data-analysis` |
+| Analisis di Jupyter notebook | `data/data-analysis-jupyter`, `data/data-jupyter-python` |
+| Analisis statistik ketat (uji hipotesis, effect size, reproducible) | `data/scientific-data-analysis` |
+| pandas / numpy / matplotlib best practice | `data/pandas-best-practices`, `data/numpy-best-practices`, `data/matplotlib-best-practices` |
+| scikit-learn / scipy / AutoML tuning | `data/scikit-learn-best-practices`, `data/scipy-best-practices`, `data/automl-hyperparameter-optimization` |
+| SQL untuk analisis | `data/sql-best-practices` (+ `databases/sql-pro`) |
+| Data warehouse Snowflake / pipeline | `data/snowflake-data-engineering` |
+| Dashboard / visualisasi data dari requirements | `data/dashboard-builder` |
+| Scraping data dari web/API | `data/data-scraper-agent` |
+| Pipeline ML, RAG, fine-tune, pandas lanjutan, spark, prompt | `ai-ml/<nama>` |
+
+> Analisis pasar/crypto khusus → tetap ke `trading/` (67 skill: indikator, backtest, risk, on-chain).
 
 ### Trading — Analisis & Strategi (`<ROOT>\trading\`)
 

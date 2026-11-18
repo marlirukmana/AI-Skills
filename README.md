@@ -1,6 +1,6 @@
 # Koleksi AI Skills — Web Developer + Trading + Security + Bahasa (Full-Stack Library)
 
-Kumpulan **362 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
+Kumpulan **377 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
 
 ## Cara Pakai
 
@@ -271,6 +271,21 @@ Tambahan pentest & audit (56 skill total di `security/`):
 | `postmark-inbound` | Parse inbound email | resmi |
 | `postmark-email-best-practices` | Deliverability & praktik Postmark | resmi |
 
+### `data/` — Data Analyst & Data Science (15 skill)
+
+| Skill | Fungsi | Sumber |
+|---|---|---|
+| `data-analyst` | Analyst core: pandas, validasi data, visualisasi, Jupyter | Mindrally (268-skill pack) |
+| `analytics-data-analysis` | Pipeline EDA: load→clean→explore→visualize→validate→document | Mindrally |
+| `data-analysis-jupyter`, `data-jupyter-python` | Workflow Jupyter: notebook rapi, reproducible | Mindrally |
+| `scientific-data-analysis` | Analisis statistik ketat: uji asumsi, effect size, publikasi | itallstartedwithaidea |
+| `pandas-best-practices`, `numpy-best-practices`, `matplotlib-best-practices` | Library-specific best practice | Mindrally |
+| `scikit-learn-best-practices`, `scipy-best-practices`, `automl-hyperparameter-optimization` | ML & tuning | Mindrally |
+| `sql-best-practices` | SQL untuk analisis | Mindrally |
+| `snowflake-data-engineering` | Data warehouse/pipeline Snowflake | Mindrally |
+| `dashboard-builder` | Dashboard data dari requirements | defuj |
+| `data-scraper-agent` | Scraping data web/API | defuj |
+
 ### `databases/` (3) · `ai-ml/` (6)
 
 - `databases/`: `sql-pro`, `postgres-pro`, `database-optimizer`
@@ -357,6 +372,7 @@ Skill *proses* yang menaikkan kualitas output coding (dipakai **bersama** skill 
 - [ActiveCampaign/postmark-skills](https://github.com/ActiveCampaign/postmark-skills) — skill email resmi Postmark (MIT) · [defuj/opencode-agent-kit](https://github.com/defuj/opencode-agent-kit) — ci3-rest-api & koleksi 200+ skill
 - [SpillwaveSolutions/document-specialist-skill](https://github.com/SpillwaveSolutions/document-specialist-skill) + [design-doc-mermaid](https://github.com/SpillwaveSolutions/design-doc-mermaid) — dokumentasi software SRS/SDD/OpenAPI + diagram Mermaid
 - [rafaelgorski/problem-based-srs](https://github.com/rafaelgorski/problem-based-srs) — SRS problem-based (MIT) · [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) — mermaid, C4, schema DB, requirements, QA plan, draw.io
+- [Mindrally/skills](https://github.com/Mindrally/skills) — 268-skill pack (data analyst, pandas, viz, SQL) · [itallstartedwithaidea/agent-skills](https://github.com/itallstartedwithaidea/agent-skills) — scientific data analysis
 - [badseal/ssh-skill](https://github.com/badseal/ssh-skill) · [aiyanjiu-git/claude-deploy-skill](https://github.com/aiyanjiu-git/claude-deploy-skill) · [inja-online/ftp-deployer](https://github.com/inja-online/ftp-deployer)
 - [UncertaintyDeterminesYou4ndMe/powershell-windows-cli-agent-skill](https://github.com/UncertaintyDeterminesYou4ndMe/powershell-windows-cli-agent-skill) · [Misaka-Mikoto-Tech/agent-skills](https://github.com/Misaka-Mikoto-Tech/agent-skills)
 - [MohamedAbdallah-14/prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) · [shaharsha/claude-skills](https://github.com/shaharsha/claude-skills) · [lxfater/nano-image-generator-skill](https://github.com/lxfater/nano-image-generator-skill) · [sateezg/codex-bridge](https://github.com/sateezg/codex-bridge) · [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)
