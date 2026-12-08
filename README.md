@@ -1,6 +1,6 @@
 # Koleksi AI Skills — Web Developer + Trading + Security + Bahasa (Full-Stack Library)
 
-Kumpulan **377 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
+Kumpulan **379 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
 
 ## Cara Pakai
 
@@ -330,6 +330,7 @@ Skill *proses* yang menaikkan kualitas output coding (dipakai **bersama** skill 
 
 - `laravel/` + `laravel-specialist` → 13 · `php/` + `php-pro` (Jeffallan, pola 8.3+) + `php-versions` (custom: matrix fitur 7.4→8.5, deprecation traps, pola per versi target) → 8
 - `workflow/` +9 Jeffallan: `code-reviewer`, `debugging-wizard`, `test-master`, `legacy-modernizer`, `code-documenter`, `playwright-expert`, `mcp-developer`, `cli-developer`, `chaos-engineer` → 17
+- `workflow/` +2 custom: `concise-output` (kontrak output hemat token: answer-first, diff-only, tanpa narasi/restating) + `tool-use-safety` (guardrail operasi destruktif/irreversibel ke DB/API/server/MCP — konfirmasi eksplisit per operasi, verify-first read-only, blast radius terukur) → 19
 
 ## Catatan Penting
 

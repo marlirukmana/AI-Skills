@@ -1,7 +1,7 @@
 ---
 name: skill-router
 description: >-
-  Router ke perpustakaan 377 skill (Laravel, CodeIgniter, PHP, MySQL, UI/UX, testing,
+  Router ke perpustakaan 379 skill (Laravel, CodeIgniter, PHP, MySQL, UI/UX, testing,
   workflow, trading, Binance, dokumen Office, anti-slop, pentest/security-audit,
   reverse engineering, image/icon maker, SSH/FTP/PowerShell, Docker/DevOps, semua
   bahasa: Python/JS/TS/Go/Rust/Java/C#/C++/.NET, framework: React/Vue/Angular/Next/
@@ -131,6 +131,8 @@ ROOT: D:\AI-Skills
 | Review kode, debugging kompleks, testing, dokumentasi | `code-reviewer`, `debugging-wizard`, `test-master`, `code-documenter` |
 | Modernisasi kode lama | `legacy-modernizer` |
 | Playwright expert, MCP server dev, CLI tool dev, chaos engineering | `playwright-expert`, `mcp-developer`, `cli-developer`, `chaos-engineer` |
+| Jawaban hemat token/padat/ringkas, output diff-only, anti-verbose | `concise-output` |
+| Operasi berisiko ke DB/API/server/MCP — konfirmasi sebelum DELETE/DROP/rm/deploy/kirim | `tool-use-safety` |
 
 ### Bahasa & Framework (`<ROOT>\languages\`, `frameworks\`)
 
@@ -355,4 +357,5 @@ Beda dengan `writing/anti-slop` (bersihkan **teks**): suite ini **filter saat ag
 - **API key**: jangan pernah tulis key/secret ke kode atau file ter-commit. Ingatkan user: withdrawal OFF + whitelist IP untuk key Binance.
 - **Pentest/security**: hanya pada sistem milik user/yang diotorisasi. Skill `security/offensive/` & `open-sesame/` wajib konfirmasi scope dulu; audit defensif (`security/audit/`) aman dipakai kapan saja.
 - **SSH/FTP**: jangan expose private key/kredensial; prefer key auth daripada password.
+- **Operasi destruktif/irreversibel** (DELETE/DROP/TRUNCATE, rm -rf, force-push, deploy, kirim email/payment, panggil MCP tool asing): load `workflow/tool-use-safety` — wajib konfirmasi eksplisit per operasi + verifikasi read-only dulu (blast radius terukur).
 - **Path**: semua path di atas relatif ke `<ROOT>` (resolve sesuai urutan di bagian Konfigurasi). Jika file tidak ditemukan, cari dengan glob `**/SKILL.md` di folder library atau di `.devin/skills/` project.
