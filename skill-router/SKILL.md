@@ -1,7 +1,7 @@
 ---
 name: skill-router
 description: >-
-  Router ke perpustakaan 379 skill (Laravel, CodeIgniter, PHP, MySQL, UI/UX, testing,
+  Router ke perpustakaan 380 skill (Laravel, CodeIgniter, PHP, MySQL, UI/UX, testing,
   workflow, trading, Binance, dokumen Office, anti-slop, pentest/security-audit,
   reverse engineering, image/icon maker, SSH/FTP/PowerShell, Docker/DevOps, semua
   bahasa: Python/JS/TS/Go/Rust/Java/C#/C++/.NET, framework: React/Vue/Angular/Next/
@@ -104,6 +104,7 @@ ROOT: D:\AI-Skills
 | Styling dengan Tailwind / design token | `tailwind` |
 | CSS maintainable (custom property, layout) | `css` |
 | Tema untuk artifact (slide, doc, report) | `theme-factory` |
+| CV/resume personal atau company profile — struktur, ATS, anti-generik, docx/web | `cv-profile-design` (+ `documents/docx` atau `documents/pdf` untuk output file) |
 | HTML artifact multi-komponen (React, Tailwind, shadcn) | `web-artifacts-builder` |
 
 ### Testing & Refactor (`<ROOT>\testing\`)
@@ -347,6 +348,7 @@ Beda dengan `writing/anti-slop` (bersihkan **teks**): suite ini **filter saat ag
 | Fullstack feature (React + API + DB) | `frameworks/react-expert` + `frameworks/api-designer` + `databases/sql-pro` |
 | Pentest VPS/web app sendiri | `security/pt-methodology/authorized-scope-checker` + `open-sesame/net-pentest` (atau `web-pentest`) |
 | Bikin icon set app | `images/logo` + `images/app-icon` + `images/brand-consistency` |
+| CV atau company profile profesional | `cv-profile-design` + `documents/docx` (atau `documents/pdf`) + `writing/anti-slop` untuk polish teks |
 | Fitur besar dari ide kabur | `superpowers/brainstorming` → `writing-plans` → `executing-plans` + `test-driven-development` + skill domain |
 | Bug bandel yang gagal diperbaiki | `superpowers/systematic-debugging` + skill domain |
 | Task besar bisa dipecah paralel | `superpowers/subagent-driven-development` + `dispatching-parallel-agents` |

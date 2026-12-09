@@ -1,6 +1,6 @@
 # Koleksi AI Skills — Web Developer + Trading + Security + Bahasa (Full-Stack Library)
 
-Kumpulan **379 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
+Kumpulan **380 skill** terkurasi dari sumber-sumber terbaik (termasuk koleksi **resmi Laravel**, **Anthropic**, dan **PlanetScale**). Tiap skill adalah folder berisi `SKILL.md` (+ folder `references/`/`scripts/` pendukung jika ada), sesuai standar [agentskills.io](https://agentskills.io) — kompatibel dengan Devin CLI, Claude Code, Cursor, Windsurf, Copilot, Codex, dll.
 
 ## Cara Pakai
 
@@ -79,7 +79,7 @@ Setelah dicopy, skill bisa:
 |---|---|---|
 | `mysql` | Schema, indexing, query tuning, transaksi, diagnosis lock/lambat, migrasi MySQL/InnoDB (+ folder `references/` lengkap) | planetscale/database-skills |
 
-### `ui-ux/` — Desain (6 skill)
+### `ui-ux/` — Desain (7 skill)
 
 | Skill | Fungsi | Sumber |
 |---|---|---|
@@ -89,6 +89,7 @@ Setelah dicopy, skill bisa:
 | `css` | Best practice CSS: custom property, layout, maintainability | mintuz/skills |
 | `theme-factory` | Styling artifact (slide, doc, report) dengan tema profesional | anthropics/skills |
 | `web-artifacts-builder` | Bangun HTML artifact multi-komponen (React, Tailwind, shadcn/ui) | anthropics/skills |
+| `cv-profile-design` | CV/resume personal + company profile: struktur ATS-safe, bullet terukur, anti-slop khas CV, output docx/PDF/web | custom |
 
 ### `testing/` — Testing & Refactoring (5 skill)
 
